@@ -73,8 +73,8 @@ Two things to keep in mind when reading the results:
 Requires Python 3.12.
 
 ```bash
-git clone https://github.com/GiacomoAle8/ResearchMethodsProject.git
-cd ResearchMethodsProject
+git clone https://github.com/GiacomoAle8/world-happiness-factor-profiles.git
+cd world-happiness-factor-profiles
 
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
